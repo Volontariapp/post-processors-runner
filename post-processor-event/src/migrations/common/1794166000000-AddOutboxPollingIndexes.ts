@@ -23,7 +23,11 @@ export class AddOutboxPollingIndexes1794166000000 implements MigrationInterface 
   }
 
   public async down(queryRunner: QueryRunner): Promise<void> {
-    await queryRunner.query(`DROP INDEX IF EXISTS "IDX_jobs_outbox_status_created_at"`);
-    await queryRunner.query(`DROP INDEX IF EXISTS "IDX_event_queue_status_created_at"`);
+    await queryRunner.query(
+      `DROP INDEX IF EXISTS "IDX_jobs_outbox_status_created_at"`,
+    );
+    await queryRunner.query(
+      `DROP INDEX IF EXISTS "IDX_event_queue_status_created_at"`,
+    );
   }
 }
