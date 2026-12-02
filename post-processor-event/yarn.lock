@@ -3702,14 +3702,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@volontariapp/bridge-nest@npm:0.3.23, @volontariapp/bridge-nest@npm:^0.3.23":
-  version: 0.3.23
-  resolution: "@volontariapp/bridge-nest@npm:0.3.23"
+"@volontariapp/bridge-nest@npm:0.3.24, @volontariapp/bridge-nest@npm:^0.3.24":
+  version: 0.3.24
+  resolution: "@volontariapp/bridge-nest@npm:0.3.24"
   dependencies:
-    "@volontariapp/bridge": "npm:1.0.13"
-    "@volontariapp/errors": "npm:0.7.1"
-    "@volontariapp/errors-nest": "npm:0.14.2"
-    "@volontariapp/logger": "npm:0.5.0"
+    "@volontariapp/bridge": "npm:1.0.15"
+    "@volontariapp/errors": "npm:0.7.2"
+    "@volontariapp/errors-nest": "npm:0.14.3"
+    "@volontariapp/logger": "npm:0.6.0"
     ioredis: "npm:^5.11.1"
     neo4j-driver: "npm:^6.3.0"
     reflect-metadata: "npm:^0.2.2"
@@ -3721,62 +3721,62 @@ __metadata:
   peerDependenciesMeta:
     typeorm:
       optional: true
-  checksum: 10c0/18090e547287ef0050de8e0b35307f81319f835c18ac1fb39f7075d3e0e91ff8e5d6cf5d6f0e147ac0c46fdbd2371d8cd0bde4f0d0a29f5f77037fdcb8d1bc8a
+  checksum: 10c0/ed75f3a1f259d62aa12a745d606b8b868f2cd8d16cd607a6ebafbbfbb95a8c1252edee0a50048f3b2ca6ce859decef2fc7439b368ba4e02c09a982562df2b530
   languageName: node
   linkType: hard
 
-"@volontariapp/bridge@npm:1.0.13, @volontariapp/bridge@npm:^1.0.13":
-  version: 1.0.13
-  resolution: "@volontariapp/bridge@npm:1.0.13"
+"@volontariapp/bridge@npm:1.0.15, @volontariapp/bridge@npm:^1.0.15":
+  version: 1.0.15
+  resolution: "@volontariapp/bridge@npm:1.0.15"
   dependencies:
     "@types/geojson": "npm:^7946.0.16"
-    "@volontariapp/config": "npm:3.5.0"
-    "@volontariapp/errors": "npm:0.7.1"
-    "@volontariapp/logger": "npm:0.5.0"
+    "@volontariapp/config": "npm:3.6.1"
+    "@volontariapp/errors": "npm:0.7.2"
+    "@volontariapp/logger": "npm:0.6.0"
     ioredis: "npm:^5.11.1"
     neo4j-driver: "npm:^6.3.0"
     pg: "npm:^8.23.1"
     reflect-metadata: "npm:^0.2.2"
     typeorm: "npm:^0.3.31"
-  checksum: 10c0/0327b6f56a317d1fd987e5d00d8c0949a89e0d4f69d0f1a176230df247cdb8448640bed7dd3a35bbaa21a0a56160351a7eaaf3865b90a0ca505164f1d71e8866
+  checksum: 10c0/167983822852b686c9e4db5d4941f2b18427278c30549156b3d0ca8d3820765bdbe53f0b1ec47bc34f3b8418312887d9d97173922ef5a5e809b340dbba7a86ae
   languageName: node
   linkType: hard
 
-"@volontariapp/config@npm:3.5.0, @volontariapp/config@npm:^3.5.0":
-  version: 3.5.0
-  resolution: "@volontariapp/config@npm:3.5.0"
+"@volontariapp/config@npm:3.6.1, @volontariapp/config@npm:^3.6.1":
+  version: 3.6.1
+  resolution: "@volontariapp/config@npm:3.6.1"
   dependencies:
-    "@volontariapp/logger": "npm:0.5.0"
+    "@volontariapp/logger": "npm:0.6.0"
     class-transformer: "npm:^0.5.1"
     class-validator: "npm:^0.15.1"
     ioredis: "npm:^5.11.1"
     neo4j-driver: "npm:^6.3.0"
     reflect-metadata: "npm:^0.2.2"
     typeorm: "npm:^0.3.31"
-  checksum: 10c0/b810c0925c9eafbb3a6a6974e229cfb2b7a6dda99bb4b9c53e32adf310f5a1c930c08ad3123309b4ee14842086624d80f9117678823718fe0a9f4c2187f6e450
+  checksum: 10c0/03919e172333111fc02157a962740f1668884870c771b6eeb0eebcc997c13986bf41ddb697980c986e79d055b087d11df7da30db8a3d1b164b89dc8a37431366
   languageName: node
   linkType: hard
 
-"@volontariapp/contracts@npm:4.13.2":
-  version: 4.13.2
-  resolution: "@volontariapp/contracts@npm:4.13.2"
+"@volontariapp/contracts@npm:4.13.3":
+  version: 4.13.3
+  resolution: "@volontariapp/contracts@npm:4.13.3"
   dependencies:
-    "@volontariapp/logger": "npm:0.5.0"
+    "@volontariapp/logger": "npm:0.6.0"
     protobufjs: "npm:^7.5.8"
-  checksum: 10c0/a3113a19364a684fa4e8b5842ce9d326c186d488255b6cc8f0b7f9c832ee69d09e51e2dd03f07b4079d47ba2ae45ed713f8f8ac3078dacdf1f4df0bf96b2bc0f
+  checksum: 10c0/d32e0b351f7237220c4187a65a20b463a67b38016308cf4ada51631c4c9a7af03f2b071f44328fbabe9432c67fa2489d0db3a9912ede325da96d8579fa84c035
   languageName: node
   linkType: hard
 
-"@volontariapp/database@npm:3.13.2, @volontariapp/database@npm:^3.13.2":
-  version: 3.13.2
-  resolution: "@volontariapp/database@npm:3.13.2"
+"@volontariapp/database@npm:3.15.1, @volontariapp/database@npm:^3.15.1":
+  version: 3.15.1
+  resolution: "@volontariapp/database@npm:3.15.1"
   dependencies:
     "@opentelemetry/api": "npm:^1.9.0"
-    "@volontariapp/bridge": "npm:1.0.13"
-    "@volontariapp/config": "npm:3.5.0"
-    "@volontariapp/errors": "npm:0.7.1"
-    "@volontariapp/logger": "npm:0.5.0"
-    "@volontariapp/messaging": "npm:2.34.7"
+    "@volontariapp/bridge": "npm:1.0.15"
+    "@volontariapp/config": "npm:3.6.1"
+    "@volontariapp/errors": "npm:0.7.2"
+    "@volontariapp/logger": "npm:0.6.0"
+    "@volontariapp/messaging": "npm:2.35.1"
     "@volontariapp/shared": "npm:0.20.0"
     class-transformer: "npm:^0.5.1"
     class-validator: "npm:^0.15.1"
@@ -3784,34 +3784,36 @@ __metadata:
     reflect-metadata: "npm:^0.2.2"
   peerDependencies:
     typeorm: ^0.3.28
-  checksum: 10c0/89d9bcffe0dd775b9dfeda38e3a9a2efce6e3add21fe146541cb20855d3f82d7e2b367e19b92e55489c6682edb77cdf4e0119bfe1f3cbcde4aecb639dc22310f
+  bin:
+    volontariapp-outbox-requeue: ./dist/cli/requeue.js
+  checksum: 10c0/7b6a582548b18131c033492b989068702ca984947bbda4ddc86b015bf8f5e9f7952f3b94ed8bf5228653eec7b6cb5efb45e6199a017498b8bed96ef1411b8f2b
   languageName: node
   linkType: hard
 
-"@volontariapp/domain-event@npm:^3.16.9":
-  version: 3.16.9
-  resolution: "@volontariapp/domain-event@npm:3.16.9"
+"@volontariapp/domain-event@npm:^3.17.3":
+  version: 3.17.3
+  resolution: "@volontariapp/domain-event@npm:3.17.3"
   dependencies:
     "@nestjs/common": "npm:^11.2.8"
-    "@volontariapp/contracts": "npm:4.13.2"
-    "@volontariapp/database": "npm:3.13.2"
-    "@volontariapp/errors": "npm:0.7.1"
-    "@volontariapp/errors-nest": "npm:0.14.2"
-    "@volontariapp/logger": "npm:0.5.0"
-    "@volontariapp/messaging": "npm:2.34.7"
-    "@volontariapp/outbox": "npm:0.10.44"
+    "@volontariapp/contracts": "npm:4.13.3"
+    "@volontariapp/database": "npm:3.15.1"
+    "@volontariapp/errors": "npm:0.7.2"
+    "@volontariapp/errors-nest": "npm:0.14.3"
+    "@volontariapp/logger": "npm:0.6.0"
+    "@volontariapp/messaging": "npm:2.35.1"
+    "@volontariapp/outbox": "npm:0.11.2"
     "@volontariapp/shared": "npm:0.20.0"
     class-transformer: "npm:^0.5.1"
-  checksum: 10c0/233509ad76d98cea4acbf8f548aae8c2e053ae3baddc30369b7998f4b7f2b05c64f4463a4581edaba3b168fcb163e10530e6ca875e3e65355d385b8d47e3129d
+  checksum: 10c0/527454cd46f6146538d4aa2dd2acfb53f042ed4ba3f5f20f229521b94b748a077615b9d13b9a52c9ff64eec1b25432c34de05b930a6dbf0190e24885955b1de4
   languageName: node
   linkType: hard
 
-"@volontariapp/errors-nest@npm:0.14.2":
-  version: 0.14.2
-  resolution: "@volontariapp/errors-nest@npm:0.14.2"
+"@volontariapp/errors-nest@npm:0.14.3":
+  version: 0.14.3
+  resolution: "@volontariapp/errors-nest@npm:0.14.3"
   dependencies:
-    "@volontariapp/errors": "npm:0.7.1"
-    "@volontariapp/logger": "npm:0.5.0"
+    "@volontariapp/errors": "npm:0.7.2"
+    "@volontariapp/logger": "npm:0.6.0"
     reflect-metadata: "npm:^0.2.2"
     rxjs: "npm:^7.8.1"
   peerDependencies:
@@ -3828,16 +3830,16 @@ __metadata:
       optional: true
     "@nestjs/swagger":
       optional: true
-  checksum: 10c0/23821ed42510be740eea03567fceaa43e47ef9fcd4db92b5baed9b89a4fa7dd2856fd1507bb6e4c3e7927bb20db6dfc50ba7dcfaacc5d53408a18e4fc7e8ebe9
+  checksum: 10c0/55251ca93cf52521b054175989f32cade89a8c5a7235eea72f787374e1fc35a8116095a9c16889f4317e11a5d3c2b89e67e0ebaf2760b05ca81e3d5120de0220
   languageName: node
   linkType: hard
 
-"@volontariapp/errors@npm:0.7.1":
-  version: 0.7.1
-  resolution: "@volontariapp/errors@npm:0.7.1"
+"@volontariapp/errors@npm:0.7.2":
+  version: 0.7.2
+  resolution: "@volontariapp/errors@npm:0.7.2"
   dependencies:
-    "@volontariapp/logger": "npm:0.5.0"
-  checksum: 10c0/0b752c8eb07729750e26c01a97f96363558a13f1d37bd730c9a00e4557d4b8cfe344466b05de3db2f46a5f29b896964c1ec8edde0c113aac37708305b53b3321
+    "@volontariapp/logger": "npm:0.6.0"
+  checksum: 10c0/de82e3fbf3ae22a66dc77a5f96ee849d0858f2de20278acce7108e96ddc0f04afd9ad782782869b51f3d61b5010a0765a5997fcdf6811ba151889bea8b26db31
   languageName: node
   linkType: hard
 
@@ -3855,16 +3857,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@volontariapp/health-check-nest@npm:^0.1.45":
-  version: 0.1.45
-  resolution: "@volontariapp/health-check-nest@npm:0.1.45"
+"@volontariapp/health-check-nest@npm:^0.1.47":
+  version: 0.1.47
+  resolution: "@volontariapp/health-check-nest@npm:0.1.47"
   dependencies:
-    "@volontariapp/bridge": "npm:1.0.13"
-    "@volontariapp/bridge-nest": "npm:0.3.23"
-    "@volontariapp/config": "npm:3.5.0"
-    "@volontariapp/errors-nest": "npm:0.14.2"
-    "@volontariapp/health-check": "npm:1.0.13"
-    "@volontariapp/logger": "npm:0.5.0"
+    "@volontariapp/bridge": "npm:1.0.15"
+    "@volontariapp/bridge-nest": "npm:0.3.24"
+    "@volontariapp/config": "npm:3.6.1"
+    "@volontariapp/errors-nest": "npm:0.14.3"
+    "@volontariapp/health-check": "npm:1.0.15"
+    "@volontariapp/logger": "npm:0.6.0"
   peerDependencies:
     "@nestjs/axios": ^4.0.1
     "@nestjs/common": ^11.2.8
@@ -3881,43 +3883,43 @@ __metadata:
       optional: true
     typeorm:
       optional: true
-  checksum: 10c0/c76bd1b5436e9126930e9fda847ffcf84380a2343df68b56968c439741d37142b3d36b8b978182420d35af103c6371b986c743884ff50b20ce7db83f4e4382e4
+  checksum: 10c0/b8908a286ed73a44fbd868a65582954500a181e127f2131b8df1e43f8a095b3c32e4ab042d13cdb37a32ef8f3adb277951dc5c63e11b76818439ba96661e1764
   languageName: node
   linkType: hard
 
-"@volontariapp/health-check@npm:1.0.13, @volontariapp/health-check@npm:^1.0.13":
-  version: 1.0.13
-  resolution: "@volontariapp/health-check@npm:1.0.13"
+"@volontariapp/health-check@npm:1.0.15, @volontariapp/health-check@npm:^1.0.15":
+  version: 1.0.15
+  resolution: "@volontariapp/health-check@npm:1.0.15"
   dependencies:
-    "@volontariapp/bridge": "npm:1.0.13"
-    "@volontariapp/config": "npm:3.5.0"
-    "@volontariapp/errors": "npm:0.7.1"
-  checksum: 10c0/00e796aeddaa4a8224aed7412e0e1028ee304cbd076ed66de93795bddaa3ad259fa01318b61a2dd338eec9e9a14fa72d249a9cb930130055ca88c1539e458cd0
+    "@volontariapp/bridge": "npm:1.0.15"
+    "@volontariapp/config": "npm:3.6.1"
+    "@volontariapp/errors": "npm:0.7.2"
+  checksum: 10c0/fbc7d1bfc79b103c7858229df352471d094b4c81224afaea2f31fb96ca0e208f270420a3c99bc7aa7669e52d47ec71eb0a0d0a17d802647b5bb980665f598732
   languageName: node
   linkType: hard
 
-"@volontariapp/logger@npm:0.5.0, @volontariapp/logger@npm:^0.5.0":
-  version: 0.5.0
-  resolution: "@volontariapp/logger@npm:0.5.0"
+"@volontariapp/logger@npm:0.6.0, @volontariapp/logger@npm:^0.6.0":
+  version: 0.6.0
+  resolution: "@volontariapp/logger@npm:0.6.0"
   dependencies:
     "@opentelemetry/api": "npm:^1.9.0"
-  checksum: 10c0/88832245d0f5160cc7e956b9e15b88a411a114a9764c3cc0d4f82545ff3490678b8d9e7ebd8b90d5de5e4d777bd760e3050d332b1a1e5371b5fa7a21c88f61f3
+  checksum: 10c0/d7287060c7817e5ee69d40f33d1c1603a7cc50ca6ea4b3d20acac78e967a356a9428eb52217d6e78ffe05cfc31818bc11169b068d9a17a34941ce3e0c23b10f6
   languageName: node
   linkType: hard
 
-"@volontariapp/messaging@npm:2.34.7, @volontariapp/messaging@npm:^2.34.7":
-  version: 2.34.7
-  resolution: "@volontariapp/messaging@npm:2.34.7"
+"@volontariapp/messaging@npm:2.35.1, @volontariapp/messaging@npm:^2.35.1":
+  version: 2.35.1
+  resolution: "@volontariapp/messaging@npm:2.35.1"
   dependencies:
-    "@volontariapp/contracts": "npm:4.13.2"
+    "@volontariapp/contracts": "npm:4.13.3"
     "@volontariapp/shared": "npm:0.20.0"
-  checksum: 10c0/956b7d6bc34c719acff079735ca7c87550941c5b3d8b35406a7b797f01171f18260eede88d3e6e0562b14fcda14fd239d519458e1288c4900503c8f086ca475d
+  checksum: 10c0/1225bced637f99283a919c6af2e242bd69472ecda482691eb89db27e3335b695b30216b588d9a3dc0bb67fbe6d9bf26f0ff35bc6a017dc4f86fb86a6b82c1be7
   languageName: node
   linkType: hard
 
-"@volontariapp/monitoring@npm:2.5.1, @volontariapp/monitoring@npm:^2.5.1":
-  version: 2.5.1
-  resolution: "@volontariapp/monitoring@npm:2.5.1"
+"@volontariapp/monitoring@npm:2.5.2, @volontariapp/monitoring@npm:^2.5.2":
+  version: 2.5.2
+  resolution: "@volontariapp/monitoring@npm:2.5.2"
   dependencies:
     "@opentelemetry/api": "npm:^1.9.0"
     "@opentelemetry/auto-instrumentations-node": "npm:^0.75.0"
@@ -3929,58 +3931,51 @@ __metadata:
     "@opentelemetry/sdk-node": "npm:^0.217.0"
     "@opentelemetry/sdk-trace-base": "npm:^2.7.1"
     "@opentelemetry/semantic-conventions": "npm:^1.44.0"
-    "@volontariapp/logger": "npm:0.5.0"
-  checksum: 10c0/5aada16c1ead22251afadc81b74d14241fbfcf3fbb608c41aa54f3b751efdef99b2220d508c00e44f8e084c4dd283a165048e41f97a2436f395bb02ffa46cd89
+    "@volontariapp/logger": "npm:0.6.0"
+  checksum: 10c0/482bbbdadc64feb2248d4fd589d3b91901c05371cae27b505bdb1819539a02c910fdcf2e2a58d5c2a5f9f169c6a37bfb5cfc0a59c57533df4e2b8da8325c05d7
   languageName: node
   linkType: hard
 
-"@volontariapp/outbox@npm:0.10.44, @volontariapp/outbox@npm:^0.10.44":
-  version: 0.10.44
-  resolution: "@volontariapp/outbox@npm:0.10.44"
+"@volontariapp/outbox@npm:0.11.2, @volontariapp/outbox@npm:^0.11.2":
+  version: 0.11.2
+  resolution: "@volontariapp/outbox@npm:0.11.2"
   dependencies:
-    "@volontariapp/config": "npm:3.5.0"
-    "@volontariapp/database": "npm:3.13.2"
-    "@volontariapp/errors": "npm:0.7.1"
-    "@volontariapp/logger": "npm:0.5.0"
-    "@volontariapp/messaging": "npm:2.34.7"
+    "@volontariapp/config": "npm:3.6.1"
+    "@volontariapp/database": "npm:3.15.1"
+    "@volontariapp/errors": "npm:0.7.2"
+    "@volontariapp/logger": "npm:0.6.0"
+    "@volontariapp/messaging": "npm:2.35.1"
     "@volontariapp/shared": "npm:0.20.0"
     "@volontariapp/testing": "npm:1.0.3"
     bullmq: "npm:^5.76.11"
     ioredis: "npm:^5.11.1"
-  checksum: 10c0/6744909bbd622ef770786b57f2e7eb25f2d08226b5d75cac9f7b8608152a1080fb90cc40e8033df23d6473075ef5a0832492d16472f2a142993ce559c3da715f
+  checksum: 10c0/5f5af1e3f01237b034a54f85f2ebce625620605ce59a973e75cf5c16dc2efd193aa2ac9b366a58df4484e15396079bba274cbf1b45b42e4c8bb538b62f079256
   languageName: node
   linkType: hard
 
-"@volontariapp/post-processors@npm:3.7.0":
-  version: 3.7.0
-  resolution: "@volontariapp/post-processors@npm:3.7.0"
+"@volontariapp/post-processors@npm:3.7.4":
+  version: 3.7.4
+  resolution: "@volontariapp/post-processors@npm:3.7.4"
   dependencies:
-    "@volontariapp/database": "npm:3.13.2"
-    "@volontariapp/errors": "npm:0.7.1"
-    "@volontariapp/health-check": "npm:1.0.13"
-    "@volontariapp/logger": "npm:0.5.0"
-    "@volontariapp/messaging": "npm:2.34.7"
-    "@volontariapp/monitoring": "npm:2.5.1"
-    "@volontariapp/outbox": "npm:0.10.44"
+    "@volontariapp/database": "npm:3.15.1"
+    "@volontariapp/errors": "npm:0.7.2"
+    "@volontariapp/health-check": "npm:1.0.15"
+    "@volontariapp/logger": "npm:0.6.0"
+    "@volontariapp/messaging": "npm:2.35.1"
+    "@volontariapp/monitoring": "npm:2.5.2"
+    "@volontariapp/outbox": "npm:0.11.2"
     "@volontariapp/shared": "npm:0.20.0"
   peerDependencies:
     "@nestjs/common": ^11.2.8
     ioredis: ^5.0.0
-  checksum: 10c0/83664becec422912adb6b2b25525769ae7f59c32f8adf2c49e4c13282ce6441304ac843b553d11cc76b1554bdac6178cc3c9c0234832e9fbce53f81bfa22a77f
+  checksum: 10c0/ea1d39db8aff545efe45387fb3f88466b66c5287cb4ff5185995df39796855ebbc842f55a10fb261d7ac00df27a212ec5f49e04641506e98e4b8ca177f170af3
   languageName: node
   linkType: hard
 
-"@volontariapp/shared@npm:0.20.0":
+"@volontariapp/shared@npm:0.20.0, @volontariapp/shared@npm:^0.20.0":
   version: 0.20.0
   resolution: "@volontariapp/shared@npm:0.20.0"
   checksum: 10c0/5e9226514d3859cd8d09d957ec1d45da511c9b236efc73f4bdf15784a3bb6d86dade00442f5511deeb61e765eca5f9b4fd31359970781d8419d401a8ebc8e6d4
-  languageName: node
-  linkType: hard
-
-"@volontariapp/shared@npm:^0.18.1":
-  version: 0.18.1
-  resolution: "@volontariapp/shared@npm:0.18.1"
-  checksum: 10c0/cc0fc3e3bb8d2e9b8a90b813845b41781ed993dd882a2e2527438d2b07f3d9110c6c8216afc6c35808c7a7cb12eeb7b7e48fafe4c6c66157cb30db2c1c276f65
   languageName: node
   linkType: hard
 
@@ -8152,20 +8147,20 @@ __metadata:
     "@nestjs/typeorm": "npm:^11.0.3"
     "@types/jest": "npm:^30.0.0"
     "@types/node": "npm:^22.20.5"
-    "@volontariapp/bridge": "npm:^1.0.13"
-    "@volontariapp/bridge-nest": "npm:^0.3.23"
-    "@volontariapp/config": "npm:^3.5.0"
-    "@volontariapp/database": "npm:^3.13.2"
-    "@volontariapp/domain-event": "npm:^3.16.9"
+    "@volontariapp/bridge": "npm:^1.0.15"
+    "@volontariapp/bridge-nest": "npm:^0.3.24"
+    "@volontariapp/config": "npm:^3.6.1"
+    "@volontariapp/database": "npm:^3.15.1"
+    "@volontariapp/domain-event": "npm:^3.17.3"
     "@volontariapp/eslint-config": "npm:^2.2.5"
-    "@volontariapp/health-check": "npm:^1.0.13"
-    "@volontariapp/health-check-nest": "npm:^0.1.45"
-    "@volontariapp/logger": "npm:^0.5.0"
-    "@volontariapp/messaging": "npm:^2.34.7"
-    "@volontariapp/monitoring": "npm:^2.5.1"
-    "@volontariapp/outbox": "npm:^0.10.44"
-    "@volontariapp/post-processors": "npm:3.7.0"
-    "@volontariapp/shared": "npm:^0.18.1"
+    "@volontariapp/health-check": "npm:^1.0.15"
+    "@volontariapp/health-check-nest": "npm:^0.1.47"
+    "@volontariapp/logger": "npm:^0.6.0"
+    "@volontariapp/messaging": "npm:^2.35.1"
+    "@volontariapp/monitoring": "npm:^2.5.2"
+    "@volontariapp/outbox": "npm:^0.11.2"
+    "@volontariapp/post-processors": "npm:3.7.4"
+    "@volontariapp/shared": "npm:^0.20.0"
     "@volontariapp/testing": "npm:^1.0.3"
     axios: "npm:^1.21.0"
     class-transformer: "npm:^0.5.1"
