@@ -19,6 +19,8 @@ export default tseslint.config(
             'src/tests/unit/*.spec.ts',
           ],
           defaultProject: 'tsconfig.eslint.json',
+          // Specs are outside tsconfig.json and all go through the default project (default cap: 8).
+          maximumDefaultProjectFileMatchCount_THIS_WILL_SLOW_DOWN_LINTING: 20,
         },
         tsconfigRootDir: import.meta.dirname,
       },
