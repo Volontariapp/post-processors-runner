@@ -21,6 +21,7 @@ import {
 import { CustomConfig } from '../config/custom-config.js';
 import { Logger } from '@volontariapp/logger';
 import { TypeOrmModule } from '@nestjs/typeorm';
+import { EventQueueModel, JobsOutboxModel } from '@volontariapp/database';
 
 @Global()
 @Module({})
@@ -36,7 +37,16 @@ export class InfrastructureModule implements OnApplicationShutdown {
     return {
       module: InfrastructureModule,
       imports: [
-        PostgresBridgeModule.register(config.db),
+        // the job outbox post-processors run on this DataSource, not on the Nest TypeORM one
+        PostgresBridgeModule.register({
+          host: config.db.host,
+          port: config.db.port,
+          username: config.db.username,
+          password: config.db.password,
+          database: config.db.database,
+          ssl: config.db.ssl,
+          entities: [EventQueueModel, JobsOutboxModel],
+        }),
         RedisBridgeModule.register(config.redis),
         Neo4jBridgeModule.register(config.neo4j),
         TypeOrmModule.forRoot({
