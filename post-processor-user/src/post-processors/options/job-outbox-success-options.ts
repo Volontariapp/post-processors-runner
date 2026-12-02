@@ -1,3 +1,4 @@
+import { getEventStreamName } from '@volontariapp/messaging';
 import { Streams } from '@volontariapp/shared';
 import { CustomConfig } from '../../config/custom-config.js';
 import { JOB_OUTBOX_SUCCESS_POST_PROCESSOR_OPTIONS } from './constants.js';
@@ -6,7 +7,7 @@ export const postProcessorsJobOutboxSuccessOptionsProvider = {
   provide: JOB_OUTBOX_SUCCESS_POST_PROCESSOR_OPTIONS,
   useFactory: (customConfig: CustomConfig) => ({
     groupName: customConfig.postProcessor.groupName,
-    streamName: Streams.USER_JOB_OUTBOX_SUCCESS,
+    streamName: getEventStreamName(Streams.USER_JOB_OUTBOX_SUCCESS),
     batchSize: customConfig.postProcessor.batchSize,
     blockTimeout: customConfig.postProcessor.blockTimeout,
     idempotencyTtlSeconds: customConfig.postProcessor.idempotencyTtlSeconds,

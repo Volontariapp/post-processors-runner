@@ -33,7 +33,7 @@ Ports and databases are the defaults of each `config/default.config.json`. Strea
 | `stream:event-social-wished` | Evaluates the wishlist badge |
 | `stream:event:finished` | Evaluates the event finished badges; a second consumer group (suffix `-impact-score`) credits the impact score to the participants |
 | `stream:user:deletion:success` | Finalizes the account deletion (`UserService.finalizeDeletion`) |
-| `user:job:outbox:success`, `user:job:outbox:failure` | Job status |
+| `stream:user:job:outbox:success`, `stream:user:job:outbox:failure` | Job status |
 
 Also ships `yarn backfill:badge-counters` (`src/scripts/backfill-badge-counters.ts`, options `--dry-run`, `--user=<uuid>`, `--batch-size=<n>`; run it after `yarn build`).
 
@@ -43,7 +43,7 @@ Also ships `yarn backfill:badge-counters` (`src/scripts/backfill-badge-counters.
 | :--- | :--- |
 | `stream:user:deleted:post` | Purges the user's posts, anonymizes their comments, then acknowledges with `USER_POST_DELETED` or `USER_POST_DELETION_FAILED` |
 | `stream:storage:file_scanned`, `stream:storage:file_rejected`, `stream:storage:attachment_rejected` | Updates the scan status of a post media |
-| `post:job:outbox:success`, `post:job:outbox:failure` | Job status |
+| `stream:post:job:outbox:success`, `stream:post:job:outbox:failure` | Job status |
 
 ### post-processor-event
 
@@ -73,7 +73,7 @@ Also ships `yarn backfill:badge-counters` (`src/scripts/backfill-badge-counters.
 | `stream:event:cover_replaced`, `stream:user:avatar_replaced` | Attaches the new file and releases the previous one |
 | `stream:event:deleted`, `stream:post-deleted` | Releases the files of the deleted entity |
 | `stream:user:deleted:storage` | Marks the user's files for deletion, then acknowledges with `USER_STORAGE_DELETED` or `USER_STORAGE_DELETION_FAILED` |
-| `storage:job:outbox:success`, `storage:job:outbox:failure` | Job status |
+| `stream:storage:job:outbox:success`, `stream:storage:job:outbox:failure` | Job status |
 
 ### post-processor-ranking
 
@@ -88,7 +88,7 @@ Post-processors here never compute a ranking: they record signals and write comp
 | `stream:post-created` | Records the event mention and writes a feed fan-out job |
 | `stream:post-deleted` | Removes the event mention |
 | `stream:post-liked`, `stream:post-unliked` | Records the like in the like log, without any recomputation |
-| `ranking:job:outbox:success`, `ranking:job:outbox:failure` | Job status |
+| `stream:ranking:job:outbox:success`, `stream:ranking:job:outbox:failure` | Job status |
 
 ## Getting started
 
