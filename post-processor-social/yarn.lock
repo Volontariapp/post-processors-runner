@@ -3790,9 +3790,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@volontariapp/domain-social@npm:^0.22.1":
-  version: 0.22.1
-  resolution: "@volontariapp/domain-social@npm:0.22.1"
+"@volontariapp/domain-social@npm:^0.22.2":
+  version: 0.22.2
+  resolution: "@volontariapp/domain-social@npm:0.22.2"
   dependencies:
     "@nestjs/common": "npm:^11.2.8"
     "@nestjs/typeorm": "npm:^11.0.3"
@@ -3803,11 +3803,11 @@ __metadata:
     "@volontariapp/errors-nest": "npm:0.14.3"
     "@volontariapp/logger": "npm:0.6.0"
     "@volontariapp/messaging": "npm:2.35.1"
-    "@volontariapp/outbox": "npm:0.11.2"
+    "@volontariapp/outbox": "npm:0.11.3"
     "@volontariapp/shared": "npm:0.20.0"
     neo4j-driver: "npm:^6.3.0"
     reflect-metadata: "npm:^0.2.2"
-  checksum: 10c0/427aa3da9600df4053f9621ed8a5d54355bea1a901135abcdddb6f5de1c4877144be03c3e767a2956436cb3bf63490298a3521221149fe4b0917f810bd290e95
+  checksum: 10c0/a4f07a29024ef592ced018395811c73ceeaaa6442f50882c821721bcb8ee8ae7232967e39b1b2ea2ae2a4102547c3af2a0c88ea05b2d846fdfd50b13f7437bc5
   languageName: node
   linkType: hard
 
@@ -3939,9 +3939,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@volontariapp/outbox@npm:0.11.2, @volontariapp/outbox@npm:^0.11.2":
-  version: 0.11.2
-  resolution: "@volontariapp/outbox@npm:0.11.2"
+"@volontariapp/outbox@npm:0.11.3, @volontariapp/outbox@npm:^0.11.3":
+  version: 0.11.3
+  resolution: "@volontariapp/outbox@npm:0.11.3"
   dependencies:
     "@volontariapp/config": "npm:3.6.1"
     "@volontariapp/database": "npm:3.15.1"
@@ -3952,13 +3952,13 @@ __metadata:
     "@volontariapp/testing": "npm:1.0.3"
     bullmq: "npm:^5.76.11"
     ioredis: "npm:^5.11.1"
-  checksum: 10c0/5f5af1e3f01237b034a54f85f2ebce625620605ce59a973e75cf5c16dc2efd193aa2ac9b366a58df4484e15396079bba274cbf1b45b42e4c8bb538b62f079256
+  checksum: 10c0/388a743703b4cd8ae0380c6718188426f4842e6226375a11d9a11e79aa533abb9058ab7f1ebb1c506133ec23bac8ee1b1df675c65e913ea777be2640c79ed685
   languageName: node
   linkType: hard
 
-"@volontariapp/post-processors@npm:3.7.4":
-  version: 3.7.4
-  resolution: "@volontariapp/post-processors@npm:3.7.4"
+"@volontariapp/post-processors@npm:3.7.5":
+  version: 3.7.5
+  resolution: "@volontariapp/post-processors@npm:3.7.5"
   dependencies:
     "@volontariapp/database": "npm:3.15.1"
     "@volontariapp/errors": "npm:0.7.2"
@@ -3966,12 +3966,12 @@ __metadata:
     "@volontariapp/logger": "npm:0.6.0"
     "@volontariapp/messaging": "npm:2.35.1"
     "@volontariapp/monitoring": "npm:2.5.2"
-    "@volontariapp/outbox": "npm:0.11.2"
+    "@volontariapp/outbox": "npm:0.11.3"
     "@volontariapp/shared": "npm:0.20.0"
   peerDependencies:
     "@nestjs/common": ^11.2.8
     ioredis: ^5.0.0
-  checksum: 10c0/ea1d39db8aff545efe45387fb3f88466b66c5287cb4ff5185995df39796855ebbc842f55a10fb261d7ac00df27a212ec5f49e04641506e98e4b8ca177f170af3
+  checksum: 10c0/20c3f6704408d52531f11427ac795e79272959f6820f7309367b4502c6b61a8e4ee9426675e4c771aa26cb273069f0b2e72ca553bb6fb492c6de3212a3356d00
   languageName: node
   linkType: hard
 
@@ -8154,15 +8154,15 @@ __metadata:
     "@volontariapp/bridge-nest": "npm:^0.3.24"
     "@volontariapp/config": "npm:^3.6.1"
     "@volontariapp/database": "npm:^3.15.1"
-    "@volontariapp/domain-social": "npm:^0.22.1"
+    "@volontariapp/domain-social": "npm:^0.22.2"
     "@volontariapp/eslint-config": "npm:^2.2.5"
     "@volontariapp/health-check": "npm:^1.0.15"
     "@volontariapp/health-check-nest": "npm:^0.1.47"
     "@volontariapp/logger": "npm:^0.6.0"
     "@volontariapp/messaging": "npm:^2.35.1"
     "@volontariapp/monitoring": "npm:^2.5.2"
-    "@volontariapp/outbox": "npm:^0.11.2"
-    "@volontariapp/post-processors": "npm:3.7.4"
+    "@volontariapp/outbox": "npm:^0.11.3"
+    "@volontariapp/post-processors": "npm:3.7.5"
     "@volontariapp/shared": "npm:^0.20.0"
     "@volontariapp/testing": "npm:^1.0.3"
     axios: "npm:^1.21.0"
